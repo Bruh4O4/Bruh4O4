@@ -9,19 +9,11 @@ I am a passionate **Frontend & Aspiring Fullstack Developer** currently in my 1s
 <table>
   <tr>
     <td><strong>Frontend & Core</strong></td>
-    <td>
-      <img src="https://shields.io" alt="HTML5"/>
-      <img src="https://shields.io" alt="CSS3"/>
-      <img src="https://shields.io" alt="JavaScript"/>
-    </td>
+    <td>HTML5, CSS3 (Flexbox, Grid), JavaScript (ES6+)</td>
   </tr>
   <tr>
-    <td><strong>Backend & Tools</strong></td>
-    <td>
-      <img src="https://shields.io" alt="Git"/>
-      <img src="https://shields.io" alt="GitHub"/>
-      <img src="https://shields.io" alt="VS Code"/>
-    </td>
+    <td><strong>Tools & Workflow</strong></td>
+    <td>Git, GitHub, VS Code, NPM</td>
   </tr>
 </table>
 
