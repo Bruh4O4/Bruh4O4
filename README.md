@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi there, I'm Diana / Bruh4O4! 👋
 
-<!--
-**Bruh4O4/Bruh4O4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate **Frontend & Aspiring Fullstack Developer** currently in my 1st year of university. I focus on creating clean, responsive web interfaces and building efficient server-side applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+
+<table>
+  <tr>
+    <td><strong>Frontend & Core</strong></td>
+    <td>
+      <img src="https://shields.io" alt="HTML5"/>
+      <img src="https://shields.io" alt="CSS3"/>
+      <img src="https://shields.io" alt="JavaScript"/>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend & Tools</strong></td>
+    <td>
+      <img src="https://shields.io" alt="Git"/>
+      <img src="https://shields.io" alt="GitHub"/>
+      <img src="https://shields.io" alt="VS Code"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📚 Currently Learning & Improving
+
+I am currently leveling up my skills to move faster into Fullstack development:
+* **Advanced JavaScript:** Deep diving into asynchronous JS, Event Loop, Promises, and OOP principles.
+
+---
+
+### 🚀 Featured Projects
+
+
+
+---
+
+### 📫 Connect with me:
+
+
