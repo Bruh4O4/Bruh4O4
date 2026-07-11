@@ -1,6 +1,6 @@
-# Hi there, I'm Diana / Bruh4O4! 👋
+# Hi there, I'm Bruh4O4! 👋
 
-I am a passionate **Frontend & Aspiring Fullstack Developer** currently in my 1st year of university. I focus on creating clean, responsive web interfaces and building efficient server-side applications.
+I am a passionate **Frontend & Aspiring Fullstack Developer** currently in my 2nd year of university. I focus on creating clean, responsive web interfaces and building efficient server-side applications.
 
 ---
 
@@ -13,7 +13,7 @@ I am a passionate **Frontend & Aspiring Fullstack Developer** currently in my 1s
   </tr>
   <tr>
     <td><strong>Tools & Workflow</strong></td>
-    <td>Git, GitHub, VS Code, NPM</td>
+    <td>Git, GitHub, VS Code</td>
   </tr>
 </table>
 
