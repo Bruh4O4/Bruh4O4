@@ -9,7 +9,7 @@ I am a passionate **Frontend & Aspiring Fullstack Developer** currently in my 2n
 <table>
   <tr>
     <td><strong>Frontend & Core</strong></td>
-    <td>HTML5, CSS3 (Flexbox, Grid), JavaScript (ES6+)</td>
+    <td>HTML5, CSS3 (Flexbox, Grid), JavaScript (ES6+), TypeScript</td>
   </tr>
   <tr>
     <td><strong>Tools & Workflow</strong></td>
@@ -22,7 +22,8 @@ I am a passionate **Frontend & Aspiring Fullstack Developer** currently in my 2n
 ### 📚 Currently Learning & Improving
 
 I am currently leveling up my skills to move faster into Fullstack development:
-* **Advanced JavaScript:** Deep diving into asynchronous JS, Event Loop, Promises, and OOP principles.
+* **Backend Foundation:** Learning **Node.js** & **TypeScript** to build scalable REST APIs and work with databases.
+* **Modern Frontend:** Diving into **React** to build dynamic, production-ready web applications.
 
 ---
 
